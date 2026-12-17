@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafael Schen — Portfolio</title>
+  <meta name="description" content="Portfólio de Rafael Schen — Designer & Desenvolvedor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <!-- ===== Header / Menu ===== -->
+  <header class="site-header">
+    <a class="monogram" href="#/curriculum" data-bind="monogram" aria-label="Home">S.</a>
+
+    <nav class="site-nav" data-i18n-aria="navLabel" aria-label="Navegação principal">
+      <a href="#/curriculum" data-route="curriculum">Curriculum</a>
+      <a href="#/projects" data-route="projects">Projects</a>
+    </nav>
+
+    <div class="lang-switch" role="group" data-i18n-aria="langLabel" aria-label="Idioma">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <span aria-hidden="true">|</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== Hero (shared by both pages) ===== -->
+    <section class="hero">
+      <p class="kicker">
+        <span data-bind="kicker">Curriculum Vitae</span>
+        <span class="kicker__rule" aria-hidden="true"></span>
+        <span data-bind="year">MMXXVI</span>
+      </p>
+      <h1 class="hero__name" data-bind="name"></h1>
+      <div class="hero__meta">
+        <p class="hero__summary" data-bind="summary"></p>
+        <dl class="hero__facts">
+          <div><dt>Officium</dt><dd data-bind="role"></dd></div>
+          <div><dt>Locus</dt><dd data-bind="location"></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== Page 1: Curriculum ===== -->
+    <section class="page" data-page="curriculum" aria-labelledby="cv-title">
+      <h2 class="section-title" id="cv-title">Curriculum Vitae</h2>
+
+      <div class="grid">
+        <!-- I. Educatio & Artes -->
+        <article class="col">
+          <header class="col__head">
+            <span class="col__num">I.</span>
+            <h3 class="col__title">Educatio &amp; Artes</h3>
+          </header>
+
+          <h4 class="sub-title">Educatio</h4>
+          <ul class="edu-list" data-list="education"></ul>
+
+          <h4 class="sub-title">Artes</h4>
+          <ul class="skill-list" data-list="skills"></ul>
+
+          <h4 class="sub-title">Linguae</h4>
+          <ul class="lang-list" data-list="languages"></ul>
+        </article>
+
+        <!-- II. Experientia -->
+        <article class="col">
+          <header class="col__head">
+            <span class="col__num">II.</span>
+            <h3 class="col__title">Experientia</h3>
+          </header>
+          <ol class="timeline" data-list="experience"></ol>
+        </article>
+
+        <!-- III. Studia & Contactus -->
+        <article class="col">
+          <header class="col__head">
+            <span class="col__num">III.</span>
+            <h3 class="col__title">Studia &amp; Contactus</h3>
+          </header>
+
+          <h4 class="sub-title">Studia</h4>
+          <ul class="interest-list" data-list="interests"></ul>
+
+          <h4 class="sub-title">Contactus</h4>
+          <ul class="contact-list" data-list="contacts"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Page 2: Projects ===== -->
+    <section class="page" data-page="projects" aria-labelledby="pr-title" hidden>
+      <h2 class="section-title" id="pr-title">Opera &amp; Proiecta</h2>
+
+      <div class="grid grid--placeholder">
+        <div class="ooo">
+          <p class="ooo__title">[ Out of Order ]</p>
+          <p class="ooo__text" data-i18n="oooText"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-i18n="footer"></span> <span data-bind="year">MMXXVI</span></p>
+    <a href="#main" data-i18n="backToTop" class="to-top">Voltar ao topo</a>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
