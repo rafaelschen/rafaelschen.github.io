@@ -125,6 +125,14 @@
     $$("[data-i18n]").forEach((el) => { el.textContent = t(DATA.ui[el.dataset.i18n]); });
     $$("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(DATA.ui[el.dataset.i18nAria])); });
 
+    // CV download link follows the current language
+    const cv = DATA.cv && (DATA.cv[lang] || DATA.cv.pt);
+    $$("[data-cv]").forEach((a) => {
+      if (!cv) { a.closest("div").hidden = true; return; }
+      a.href = cv.file;
+      a.setAttribute("download", cv.name);
+    });
+
     // Lists
     $$("[data-list]").forEach((el) => {
       const key = el.dataset.list;

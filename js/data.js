@@ -145,10 +145,18 @@ window.PORTFOLIO = {
     { label: "WhatsApp", value: "+55 11 95073-4273",       href: "https://wa.me/5511950734273" }
   ],
 
+  /* ---- Currículo em PDF (botão "Baixar CV") ----------------------------
+     file = arquivo na pasta do site; name = nome com que ele é baixado.  */
+  cv: {
+    pt: { file: "cv.pdf",    name: "Rafael-Schen-Curriculo.pdf" },
+    en: { file: "cv-en.pdf", name: "Rafael-Schen-Resume.pdf" }
+  },
+
   /* ---- Textos de interface --------------------------------------------- */
   ui: {
     skip:        { pt: "Pular para o conteúdo", en: "Skip to content" },
     present:     { pt: "Atual", en: "Present" },
+    cvDownload:  { pt: "Baixar CV", en: "Download CV" },
     langLabel:   { pt: "Idioma", en: "Language" },
     navLabel:    { pt: "Navegação principal", en: "Main navigation" },
     oooText: {
